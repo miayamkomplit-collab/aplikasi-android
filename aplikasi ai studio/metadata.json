@@ -1,0 +1,6 @@
+{
+  "name": "Rencanakan Masa Depan",
+  "description": "Aplikasi perencanaan finansial keluarga untuk menghitung estimasi biaya anak dari masa kehamilan hingga lulus kuliah serta menyimpan riwayat simulasi secara lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

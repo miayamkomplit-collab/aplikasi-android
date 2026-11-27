@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Rencanakan Masa Depan</string>
+    <string name="nav_planner">Perencana</string>
+    <string name="nav_history">Riwayat</string>
+</resources>
